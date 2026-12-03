@@ -1,9 +1,9 @@
 {
   "app": "RF-Attend",
   "schema": 1,
-  "sequence": 2026112601,
-  "version": "2026.11.26.1",
-  "url": "http://109.122.197.169/rfattend-updates/RFAttend-2026.11.26.1-Windows-x64.zip",
-  "size": 62111800,
-  "sha256": "dd302f3739c7d258b4772be614ff562056def9c6b0e6d2ff31e8d54f66f907cb"
+  "sequence": 2026120303,
+  "version": "2026.12.03.3",
+  "url": "http://109.122.197.169/rfattend-updates/RFAttend-2026.12.03.3-Windows-x64.zip",
+  "size": 62161903,
+  "sha256": "70e4b7a751badef0afb3f68142fc0033789635b39474aa6c04e84cf6b2791c90"
 }
